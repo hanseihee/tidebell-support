@@ -13,7 +13,13 @@ Open an issue at https://github.com/hanseihee/tidebell-support/issues. Please in
 ## Common questions
 
 **Do I need an internet connection or an account?**
-No. Tidebell plays offline and has no accounts.
+No. Tidebell plays offline and has no accounts. Ads and purchases need a connection when you use them.
+
+**What is free, and what can I buy?**
+On iPhone and iPad the whole game is free, with a short ad before some retries after a lost dive. "Remove Ads" ($3.99) turns them off. On Mac the free trial is a plain dive up to the first keeper; "Full Game" ($2.99) unlocks every mode and sea. Either purchase counts as the full game on every device with the same Apple ID.
+
+**How do I restore a purchase?**
+Open Settings (the gear), choose the Store tab and press Restore purchases.
 
 **Where is my progress saved?**
 On your device only. Deleting the game deletes your progress.
@@ -37,7 +43,13 @@ https://github.com/hanseihee/tidebell-support/issues 에 이슈를 남겨 주세
 ## 자주 묻는 질문
 
 **인터넷 연결이나 계정이 필요한가요?**
-아니요. 오프라인으로 플레이하며 계정이 없습니다.
+아니요. 오프라인으로 플레이하며 계정이 없습니다. 광고와 구매를 쓸 때만 연결이 필요합니다.
+
+**무엇이 무료이고 무엇을 살 수 있나요?**
+iPhone·iPad에서는 게임 전체가 무료이며, 잠수에 실패한 뒤 다시 도전할 때 가끔 짧은 광고가 나옵니다. "광고 제거"(₩6,600)를 사면 광고가 사라집니다. Mac에서는 일반 잠수의 첫 수문장까지 무료로 체험할 수 있고, "전체 게임"(₩4,400)을 사면 모든 모드와 바다가 열립니다. 어느 쪽을 사도 같은 Apple ID를 쓰는 모든 기기에서 전체 게임으로 인정됩니다.
+
+**구매를 복원하려면 어떻게 하나요?**
+설정(톱니바퀴)에서 상점 탭을 고른 뒤 구매 복원을 누르세요.
 
 **진행 상황은 어디에 저장되나요?**
 기기에만 저장됩니다. 게임을 지우면 진행 상황도 지워집니다.
